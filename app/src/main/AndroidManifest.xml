@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/foreground_app_icon"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/foreground_app_icon"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BCA_2080">
+        <activity
+            android:name=".fragement.FragmentLabActivity"
+            android:exported="false" />
+        <activity
+            android:name=".lab.EventListenerLabActivity"
+            android:exported="false" />
+        <activity
+            android:name=".lab.StringsLabActivity"
+            android:exported="false" />
+        <activity
+            android:name=".lab.LayoutsLabActivity"
+            android:exported="false" />
+        <activity
+            android:name=".lifecycle.ActivityLifecycle"
+            android:exported="false" />
+        <activity
+            android:name=".WelcomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".lab.SyllabusLabActivity"
+            android:exported="true"
+            tools:ignore="DuplicateActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".signin"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.BCA_2080" />
+    </application>
+
+</manifest>

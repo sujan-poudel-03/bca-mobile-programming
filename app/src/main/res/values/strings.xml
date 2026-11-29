@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">BCA_2080 Mobile Lab</string>
+
+    <!--    &lt;!&ndash; TODO: Remove or change this placeholder text &ndash;&gt;-->
+    <string name="hello_blank_fragment">Hello from fragment 1</string>
+    <string name="hello_blank_fragment2">Hello from fragment 2</string>
+    <string name="activity_lifecycle">Activity Lifecycle</string>
+    <string name="sample_string_msg">This text comes from res/values/strings.xml</string>
+
+    <string-array name="bca_subjects_array">
+        <item>Mobile Programming</item>
+        <item>Distributed Systems</item>
+        <item>Applied Economics</item>
+        <item>Advanced Java</item>
+        <item>Network Programming</item>
+    </string-array>
+
+    <!-- All CACS351 Syllabus Topics in Order -->
+    <string-array name="cacs351_all_syllabus_topics">
+        <!-- Unit 1: Introduction to Mobile and Mobile Programming [2 HRS] -->
+        <item>Unit 1: Mobile Device (Features, Categories, History, Brands, Models and Platforms)</item>
+        <item>Unit 1: Introduction to Mobile Programming</item>
+
+        <!-- Unit 2: Introduction to Android Programming [4 HRS] -->
+        <item>Unit 2: Android Platform and History of Android</item>
+        <item>Unit 2: Environment Setup and Creating an Android Project</item>
+        <item>Unit 2: Laying Out the User Interface (View Hierarchy, Widget Attributes, String Resources, Layout Preview)</item>
+        <item>Unit 2: Creating a New Class, Setting Up the Project, and Running on the Emulator</item>
+
+        <!-- Unit 3: Designing the User Interface [5 HRS] -->
+        <item>Unit 3: Android Layout Types (Linear, Relative, Table, Absolute, Constraint) and Layout Attributes</item>
+        <item>Unit 3: Android Widgets (TextView, EditText, CheckBox, RadioButton, Spinner, etc.) and Attributes</item>
+        <item>Unit 3: Event Handling</item>
+        <item>Unit 3: Working with String, String Array, and Colors</item>
+        <item>Unit 3: Working with Resources and Drawable</item>
+        <item>Unit 3: Adding Icon to the Project</item>
+
+        <!-- Unit 4: Android Activity [4 HRS] -->
+        <item>Unit 4: The Activity Life Cycle</item>
+        <item>Unit 4: Creating Multiple Activities and Declaring Activities in the Manifest</item>
+        <item>Unit 4: Connecting Activities with Intents and Passing Data Between Activities</item>
+        <item>Unit 4: Getting a Result Back from a Child Activity</item>
+        <item>Unit 4: Getting and Setting Data to/from the Layout File</item>
+
+        <!-- Unit 5: UI Fragments, Menus and Dialogs [6 HRS] -->
+        <item>Unit 5: Need for UI Flexibility, Introduction to Fragments, and Lifecycle of Fragment</item>
+        <item>Unit 5: Creating a UI Fragment, Fragment Class, Wiring Widgets, Fragment Manager, and Activity vs Fragment</item>
+        <item>Unit 5: Menus (Introduction, Types, Implementing Menu in an Application)</item>
+        <item>Unit 5: Dialogs (Introduction, Creating a Dialog Fragment, Setting a Dialog Content)</item>
+
+        <!-- Unit 6: ListView, GridView and RecyclerView [6 HRS] -->
+        <item>Unit 6: ListView (Introduction, Features, Implementing ListView in an Application)</item>
+        <item>Unit 6: GridView (Introduction, Features, Implementing GridView in an Application)</item>
+        <item>Unit 6: RecyclerView (Introduction, Features, Implementing RecyclerView in an Application)</item>
+
+        <!-- Unit 7: Advanced Android Concepts [10 HRS] -->
+        <item>Unit 7: Local Database with SQLite (Connection, Creating Database and Tables, Data Manipulation)</item>
+        <item>Unit 7: Introduction to API, API Types, and Introduction to JSON</item>
+        <item>Unit 7: Retrieving and Sending Contents to Remote Server</item>
+        <item>Unit 7: Implementing Google Maps in Android Application</item>
+        <item>Unit 7: Procedure for Publishing Application on Google Play Store</item>
+
+        <!-- Unit 8: Introduction to iOS Programming [18 HRS] -->
+        <item>Unit 8: Introduction to iOS and iOS Programming, iOS Platform, Environment Setup, and Xcode Project</item>
+        <item>Unit 8: Building Interface, Making Connections, Running on Simulator, and Swift Language Basics</item>
+        <item>Unit 8: Views, View Hierarchy, Storyboard, View Controllers, Widgets, and Simple iOS App</item>
+    </string-array>
+
+    <!-- Unit-by-Unit Arrays for Focused Screens or Spinners -->
+    <string-array name="unit3_ui_topics_array">
+        <item>Android Layout Types (Linear, Relative, Table, Absolute, Constraint)</item>
+        <item>Layout Attributes</item>
+        <item>Android Widgets (TextView, EditText, CheckBox, RadioButton, Spinner, etc.) &amp; Attributes</item>
+        <item>Event Handling</item>
+        <item>Working with String, String Array and Colors</item>
+        <item>Working with Resources and Drawable</item>
+        <item>Adding Icon to the Project</item>
+    </string-array>
+
+    <string-array name="unit4_activity_topics_array">
+        <item>The Activity Life Cycle</item>
+        <item>Creating Multiple Activities</item>
+        <item>Declaring Activities in the Manifest</item>
+        <item>Connecting Activities with Intents</item>
+        <item>Passing Data Between Activities</item>
+        <item>Getting a Result Back from a Child Activity</item>
+        <item>Getting and Setting Data to/from the Layout File</item>
+    </string-array>
+
+    <string-array name="unit5_fragments_menus_dialogs_array">
+        <item>The Need for UI Flexibility &amp; Introduction to Fragments</item>
+        <item>Lifecycle of Fragment</item>
+        <item>Creating a UI Fragment &amp; Fragment Class</item>
+        <item>Wiring Widgets in Fragment &amp; Fragment Manager</item>
+        <item>Difference Between Activity and Fragments</item>
+        <item>Menus (Introduction, Types, Implementing Menu)</item>
+        <item>Dialogs (Introduction, Creating Dialog Fragment, Setting Dialog Content)</item>
+    </string-array>
+
+    <string-array name="unit6_adapter_views_array">
+        <item>ListView (Introduction, Features, Implementing ListView)</item>
+        <item>GridView (Introduction, Features, Implementing GridView)</item>
+        <item>RecyclerView (Introduction, Features, Implementing RecyclerView)</item>
+    </string-array>
+
+    <string-array name="unit7_advanced_android_array">
+        <item>Local Database with SQLite (Connection, Tables, Data Manipulation)</item>
+        <item>Introduction to API, API Types &amp; JSON</item>
+        <item>Retrieving Contents from Remote Server</item>
+        <item>Sending Contents to Remote Server</item>
+        <item>Implementing Google Maps in Android Application</item>
+        <item>Procedure for Publishing Application on Google Play Store</item>
+    </string-array>
+
+</resources>
+
+    <!--<resources>-->
+
+    <!--</resources>-->
