@@ -3,10 +3,13 @@ package com.example.bca_2080.lab;
 import android.content.Intent;
 import android.graphics.Color;
 import android.os.Bundle;
+import android.view.Menu;
+import android.view.MenuItem;
 import android.view.View;
 import android.widget.TableLayout;
 import android.widget.TableRow;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -69,7 +72,33 @@ public class SyllabusLabActivity extends AppCompatActivity {
         // Unit 4 & Unit 5 labs currently in your project
         list.add(new SyllabusTopic("Unit 4", "Activity Lifecycle", ActivityLifecycle.class));
         list.add(new SyllabusTopic("Unit 5", "Fragments & FragmentManager", FragmentLabActivity.class));
+        list.add(new SyllabusTopic("Unit 5", "Context & Popup Menus", MenusLabActivity.class));
+        list.add(new SyllabusTopic("Unit 5", "Dialogs & DialogFragment", DialogsLabActivity.class));
 
         return list;
+    }
+
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        getMenuInflater().inflate(R.menu.options_menu, menu);
+        return true;
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+        int id = item.getItemId();
+
+        if (id == R.id.menu_fragments_lab) {
+            startActivity(new Intent(this, FragmentLabActivity.class));
+            return true;
+        } else if (id == R.id.menu_lifecycle_lab) {
+            startActivity(new Intent(this, ActivityLifecycle.class));
+            return true;
+        } else if (id == R.id.menu_about_course) {
+            Toast.makeText(this, "TU-BCA 6th Sem - CACS351 Mobile Programming", Toast.LENGTH_SHORT).show();
+            return true;
+        }
+
+        return super.onOptionsItemSelected(item);
     }
 }

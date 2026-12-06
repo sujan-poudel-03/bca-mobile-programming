@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_fragments_lab"
+        android:title="Fragments Lab"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_lifecycle_lab"
+        android:title="Activity Lifecycle"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_about_course"
+        android:title="About CACS351"
+        app:showAsAction="never" />
+
+</menu>

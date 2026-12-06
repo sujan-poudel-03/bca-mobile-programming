@@ -28,6 +28,8 @@ public class FragmentLabActivity extends AppCompatActivity {
             return insets;
         });
 
+        // Start
+
         Button btnLoadFirst = findViewById(R.id.btnLoadFirst);
         Button btnLoadSecond = findViewById(R.id.btnLoadSecond);
 

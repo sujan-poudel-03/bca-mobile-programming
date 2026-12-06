@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:layout_marginTop="80dp"
+        android:text="Unit 5: Context &amp; Popup Menus Lab"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- View for Context Menu (Long Click Target) -->
+    <TextView
+        android:id="@+id/tvContextTarget"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:background="#E8F0FE"
+        android:padding="16dp"
+        android:text="Press and hold (Long Click) here for Context Menu"
+        android:textSize="16sp" />
+
+    <!-- Button for Popup Menu -->
+    <Button
+        android:id="@+id/btnShowPopup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="Show Popup Menu" />
+
+    <!-- Status Output -->
+    <TextView
+        android:id="@+id/tvMenuStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#F2F2F2"
+        android:padding="12dp"
+        android:text="Selected option will appear here"
+        android:textSize="15sp" />
+
+</LinearLayout>
+<!--<?xml version="1.0" encoding="utf-8"?>-->
+<!--<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    xmlns:app="http://schemas.android.com/apk/res-auto"-->
+<!--    xmlns:tools="http://schemas.android.com/tools"-->
+<!--    android:id="@+id/main"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="match_parent"-->
+<!--    tools:context=".lab.MenusLabActivity">-->
+
+<!--</androidx.constraintlayout.widget.ConstraintLayout>-->

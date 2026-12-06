@@ -12,6 +12,15 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.BCA_2080">
         <activity
+            android:name=".lab.DialogsLabActivity"
+            android:exported="false" />
+        <activity
+            android:name=".lab.SampleDialogFragment"
+            android:exported="false" />
+        <activity
+            android:name=".lab.MenusLabActivity"
+            android:exported="false" />
+        <activity
             android:name=".fragement.FragmentLabActivity"
             android:exported="false" />
         <activity
