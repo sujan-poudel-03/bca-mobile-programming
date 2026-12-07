@@ -75,6 +75,10 @@ public class SyllabusLabActivity extends AppCompatActivity {
         list.add(new SyllabusTopic("Unit 5", "Context & Popup Menus", MenusLabActivity.class));
         list.add(new SyllabusTopic("Unit 5", "Dialogs & DialogFragment", DialogsLabActivity.class));
 
+        list.add(new SyllabusTopic("Unit 6", "ListView Lab", ListViewLabActivity.class));
+        list.add(new SyllabusTopic("Unit 6", "GridView Lab", GridViewLabActivity.class));
+        list.add(new SyllabusTopic("Unit 6", "RecyclerView Lab", RecyclerViewLabActivity.class));
+
         return list;
     }
 

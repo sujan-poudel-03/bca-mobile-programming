@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="unit6_adapter_items">
+        <item>Android Architecture</item>
+        <item>Layouts &amp; Widgets</item>
+        <item>Event Listeners</item>
+        <item>Activity Lifecycle</item>
+        <item>Fragments &amp; Menus</item>
+        <item>Dialogs</item>
+        <item>ListView &amp; GridView</item>
+        <item>RecyclerView</item>
+        <item>SQLite Database</item>
+        <item>REST API &amp; JSON</item>
+    </string-array>
+</resources>

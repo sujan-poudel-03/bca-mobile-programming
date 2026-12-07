@@ -12,6 +12,15 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.BCA_2080">
         <activity
+            android:name=".lab.RecyclerViewLabActivity"
+            android:exported="false" />
+        <activity
+            android:name=".lab.GridViewLabActivity"
+            android:exported="false" />
+        <activity
+            android:name=".lab.ListViewLabActivity"
+            android:exported="false" />
+        <activity
             android:name=".lab.DialogsLabActivity"
             android:exported="false" />
         <activity
