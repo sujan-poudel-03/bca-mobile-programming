@@ -12,6 +12,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.BCA_2080">
         <activity
+            android:name=".lab.SqliteLabActivity"
+            android:exported="false" />
+        <activity
+            android:name=".lab.StudentDbHelper"
+            android:exported="false" />
+        <activity
             android:name=".lab.RecyclerViewLabActivity"
             android:exported="false" />
         <activity

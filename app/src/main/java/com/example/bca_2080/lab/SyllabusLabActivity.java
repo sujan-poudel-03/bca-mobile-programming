@@ -79,6 +79,8 @@ public class SyllabusLabActivity extends AppCompatActivity {
         list.add(new SyllabusTopic("Unit 6", "GridView Lab", GridViewLabActivity.class));
         list.add(new SyllabusTopic("Unit 6", "RecyclerView Lab", RecyclerViewLabActivity.class));
 
+        list.add(new SyllabusTopic("Unit 7", "Local Database with SQLite", SqliteLabActivity.class));
+
         return list;
     }
 
