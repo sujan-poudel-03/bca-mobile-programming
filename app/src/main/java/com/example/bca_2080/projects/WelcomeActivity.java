@@ -1,4 +1,4 @@
-package com.example.bca_2080;
+package com.example.bca_2080.projects;
 
 import android.os.Bundle;
 import android.widget.TextView;
@@ -8,6 +8,8 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+
+import com.example.bca_2080.R;
 
 public class WelcomeActivity extends AppCompatActivity {
 
@@ -22,18 +24,13 @@ public class WelcomeActivity extends AppCompatActivity {
             return insets;
         });
 
-        // Initialize the TextView where the greeting will show
         TextView tvWelcomeMessage = findViewById(R.id.tvWelcomeMessage);
-
-        // Retrieve the Intent that started this activity
         String username = getIntent().getStringExtra("EXTRA_USERNAME");
 
-        // Display the passed data
         if (username != null) {
             tvWelcomeMessage.setText("Welcome back, " + username + "!");
         } else {
             tvWelcomeMessage.setText("Welcome!");
         }
-
     }
 }

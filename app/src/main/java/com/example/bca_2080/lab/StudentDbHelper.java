@@ -26,6 +26,7 @@ public class StudentDbHelper extends SQLiteOpenHelper {
                 + COL_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, "
                 + COL_NAME + " TEXT NOT NULL, "
                 + COL_SEMESTER + " TEXT NOT NULL)";
+
         db.execSQL(createTable);
     }
 
@@ -48,7 +49,9 @@ public class StudentDbHelper extends SQLiteOpenHelper {
     public String getAllStudents() {
         SQLiteDatabase db = this.getReadableDatabase();
         Cursor cursor = db.query(TABLE_STUDENTS, null, null, null, null, null, COL_ID + " ASC");
-
+//        String query = "SELECT * FROM " + TABLE_STUDENTS;
+//        Cursor cursor = db.rawQuery(query, null);
+//        return cursor.toString();
         StringBuilder sb = new StringBuilder();
         if (cursor.moveToFirst()) {
             do {
