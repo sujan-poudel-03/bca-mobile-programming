@@ -7,7 +7,7 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:88361506274:android:9cf85a79499461d98c95bb",
+        "mobilesdk_app_id": "22222222",
         "android_client_info": {
           "package_name": "com.example.bca_2080"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyAEo2FY1bVCfFLTTCOxn1pZhc1AM_Tq6Bw"
+          "current_key": "AAAAAAAAAAAAAAAAAAAA"
         }
       ],
       "services": {
